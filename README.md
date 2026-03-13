@@ -36,7 +36,7 @@ La aplicación consta de 5 componentes desplegados como Pods individuales:
 git clone https://github.com/lusdesena/example-voting-app-kub.git
 cd example-voting-app-kub
 
-# Aplicar todos los manifiestos
+# Desplegar la infraestructura
 kubectl apply -f .
 
 # Verificar el estado
