@@ -1,0 +1,14 @@
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local overrides / secrets
+*.local.yml
+*.secret.yml
+secrets/
